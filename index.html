@@ -11,12 +11,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap"
         rel="stylesheet">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="styles.css?v=mobile-5">
-    <link rel="stylesheet" href="story-redesign.css?v=3">
+    <link rel="stylesheet" href="story-redesign.css?v=9">
 </head>
 
 <body data-page="home">
@@ -146,7 +146,8 @@
                                 coordinate outreach.
                             </span>
                             <span class="hero-desc-mobile">
-                                <span class="hero-desc-highlight">AI-matched</span> nearby donors, <strong class="hero-desc-tech">fast.</strong>
+                                <span class="hero-desc-highlight">AI-matched</span> nearby donors, <strong
+                                    class="hero-desc-tech">fast.</strong>
                             </span>
                         </p>
                         <br>
@@ -215,7 +216,7 @@
                     <!-- Left: Editorial Photograph with Gentle Corner Radius -->
                     <div class="intro-image-col">
                         <figure class="intro-image-frame">
-                            <img src="images/community-map.jpg"
+                            <img src="images/heyy.png"
                                 alt="Illustration of community map showing blood donation request and volunteer connections"
                                 class="intro-photo" width="560" height="420" loading="lazy">
                         </figure>
@@ -224,9 +225,10 @@
                     <!-- Right: Content -->
                     <div class="intro-content-col">
                         <span class="section-eyebrow">A COMMUNITY THAT SHOWS UP</span>
-                        <h2 class="intro-heading">Help begins with a connection.</h2>
+                        <h2 class="intro-heading">Help begins with a <em>connection.</em></h2>
                         <p class="intro-lead">
-                            When blood is needed, reaching willing donors should be simpler. Vizag With You helps patients
+                            When blood is needed, reaching willing donors should be simpler. Vizag With You helps
+                            patients
                             and caregivers send requests to nearby volunteers and coordinate the next step privately.
                         </p>
 
@@ -266,8 +268,13 @@
             <div class="container story-container">
 
                 <header class="story-header">
-                    <span class="section-eyebrow">HOW VIZAG WITH YOU WORKS</span>
-                    <h2 class="story-title">How Vizag With You works</h2>
+                    <div class="story-eyebrow">
+                        <span class="story-eyebrow-line" aria-hidden="true"></span>
+                        <span>HOW VIZAG WITH YOU WORKS</span>
+                    </div>
+                    <h2 class="story-title">Three simple steps to <em>help someone nearby.</em></h2>
+                    <p class="story-subtitle">From posting a request to connecting privately at an authorized blood
+                        centre — calm, voluntary, and human.</p>
                 </header>
 
                 <div class="steps-flow-container" id="stepsFlowContainer">
@@ -283,101 +290,88 @@
                             class="steps-mascot-3d-img" width="70" height="81">
                     </div>
 
-                    <!-- 7 Steps with Supporting Text -->
+                    <!-- 3 Simple Human Steps -->
                     <ol class="flow-steps-list">
                         <li class="flow-step-item is-active" data-step="1">
                             <div class="flow-step-content">
-                                <span class="flow-step-num">01</span>
-                                <div class="flow-step-text">
-                                    <h3 class="flow-step-title">Request Blood</h3>
-                                    <p class="flow-step-desc">Enter the required blood group, hospital, and location to
-                                        start a donor request.</p>
+                                <span class="flow-step-bg-num" aria-hidden="true">01</span>
+                                <div class="flow-step-meta">
+                                    <span class="flow-step-num">STEP 01</span>
+                                    <span class="flow-step-tag"><i class="fa-regular fa-clock" aria-hidden="true"></i>
+                                        Under 1 min</span>
                                 </div>
+                                <div class="flow-step-head">
+                                    <div class="flow-step-icon" aria-hidden="true">
+                                        <i class="fa-solid fa-hand-holding-droplet"></i>
+                                    </div>
+                                    <h3 class="flow-step-title">Request Blood</h3>
+                                </div>
+                                <p class="flow-step-desc">Enter the required blood group, hospital, and location to
+                                    start a donor request.</p>
                             </div>
                             <div class="flow-step-waypoint" aria-hidden="true">
                                 <span class="waypoint-inner"></span>
                             </div>
-                            <div class="flow-step-spacer" aria-hidden="true"></div>
+                            <div class="flow-step-spacer" aria-hidden="true">
+                                <div class="flow-step-cue">
+                                    <span class="cue-dot cue-dot-red"></span>
+                                    <span class="cue-text"><strong>O+</strong> needed · Visakhapatnam</span>
+                                </div>
+                            </div>
                         </li>
                         <li class="flow-step-item" data-step="2">
-                            <div class="flow-step-spacer" aria-hidden="true"></div>
+                            <div class="flow-step-spacer" aria-hidden="true">
+                                <div class="flow-step-cue">
+                                    <span class="cue-dot cue-dot-pulse"></span>
+                                    <span class="cue-text">Nearby volunteers alerted</span>
+                                </div>
+                            </div>
                             <div class="flow-step-waypoint" aria-hidden="true">
                                 <span class="waypoint-inner"></span>
                             </div>
                             <div class="flow-step-content">
-                                <span class="flow-step-num">02</span>
-                                <div class="flow-step-text">
-                                    <h3 class="flow-step-title">Find Matching Donors</h3>
+                                <span class="flow-step-bg-num" aria-hidden="true">02</span>
+                                <div class="flow-step-meta">
+                                    <span class="flow-step-num">STEP 02</span>
+                                    <span class="flow-step-tag"><i class="fa-solid fa-location-dot"
+                                            aria-hidden="true"></i> Local outreach</span>
                                 </div>
+                                <div class="flow-step-head">
+                                    <div class="flow-step-icon" aria-hidden="true">
+                                        <i class="fa-solid fa-bell"></i>
+                                    </div>
+                                    <h3 class="flow-step-title">Notifying Nearby Donors</h3>
+                                </div>
+                                <p class="flow-step-desc">Nearby matching volunteers receive an alert and choose
+                                    whether they can help.</p>
                             </div>
                         </li>
                         <li class="flow-step-item" data-step="3">
                             <div class="flow-step-content">
-                                <span class="flow-step-num">03</span>
-                                <div class="flow-step-text">
-                                    <h3 class="flow-step-title">Predict Donor Willingness</h3>
-                                    <p class="flow-step-desc">Vizag With You estimates which matching donors are most
-                                        likely to respond, helping prioritize outreach.</p>
+                                <span class="flow-step-bg-num" aria-hidden="true">03</span>
+                                <div class="flow-step-meta">
+                                    <span class="flow-step-num">STEP 03</span>
+                                    <span class="flow-step-tag"><i class="fa-solid fa-shield-halved"
+                                            aria-hidden="true"></i> Private &amp; safe</span>
                                 </div>
-                            </div>
-                            <div class="flow-step-waypoint" aria-hidden="true">
-                                <span class="waypoint-inner"></span>
-                            </div>
-                            <div class="flow-step-spacer" aria-hidden="true"></div>
-                        </li>
-                        <li class="flow-step-item" data-step="4">
-                            <div class="flow-step-spacer" aria-hidden="true"></div>
-                            <div class="flow-step-waypoint" aria-hidden="true">
-                                <span class="waypoint-inner"></span>
-                            </div>
-                            <div class="flow-step-content">
-                                <span class="flow-step-num">04</span>
-                                <div class="flow-step-text">
-                                    <h3 class="flow-step-title">Notify Nearby Donors</h3>
-                                    <p class="flow-step-desc">Nearby matching volunteers receive an alert and choose
-                                        whether they can help.</p>
-                                </div>
-                            </div>
-                        </li>
-                        <li class="flow-step-item" data-step="5">
-                            <div class="flow-step-content">
-                                <span class="flow-step-num">05</span>
-                                <div class="flow-step-text">
-                                    <h3 class="flow-step-title">Donor Accepts Request</h3>
-                                </div>
-                            </div>
-                            <div class="flow-step-waypoint" aria-hidden="true">
-                                <span class="waypoint-inner"></span>
-                            </div>
-                            <div class="flow-step-spacer" aria-hidden="true"></div>
-                        </li>
-                        <li class="flow-step-item" data-step="6">
-                            <div class="flow-step-spacer" aria-hidden="true"></div>
-                            <div class="flow-step-waypoint" aria-hidden="true">
-                                <span class="waypoint-inner"></span>
-                            </div>
-                            <div class="flow-step-content">
-                                <span class="flow-step-num">06</span>
-                                <div class="flow-step-text">
+                                <div class="flow-step-head">
+                                    <div class="flow-step-icon" aria-hidden="true">
+                                        <i class="fa-solid fa-heart-circle-check"></i>
+                                    </div>
                                     <h3 class="flow-step-title">Connect &amp; Donate</h3>
-                                    <p class="flow-step-desc">After a donor accepts, coordinate privately and arrange
-                                        donation at an authorized blood centre.</p>
                                 </div>
-                            </div>
-                        </li>
-                        <li class="flow-step-item" data-step="7">
-                            <div class="flow-step-content">
-                                <span class="flow-step-num">07</span>
-                                <div class="flow-step-text">
-                                    <h3 class="flow-step-title">Verify Donation</h3>
-                                    <p class="flow-step-desc">Confirm the completed donation to keep the request status
-                                        and donor records up to date.</p>
-                                </div>
+                                <p class="flow-step-desc">After a donor accepts, coordinate privately and arrange
+                                    donation at an authorized blood centre.</p>
                             </div>
                             <div class="flow-step-waypoint" aria-hidden="true">
                                 <span class="waypoint-inner"></span>
                             </div>
-                            <div class="flow-step-spacer" aria-hidden="true"></div>
+                            <div class="flow-step-spacer" aria-hidden="true">
+                                <div class="flow-step-cue">
+                                    <span class="cue-dot cue-dot-sage"></span>
+                                    <span class="cue-text">Connected · Blood centre</span>
+                                </div>
+                            </div>
                         </li>
                     </ol>
                 </div>
@@ -395,7 +389,7 @@
                     <!-- Content Left -->
                     <div class="privacy-content-col">
                         <span class="section-eyebrow">PRIVATE BY DESIGN</span>
-                        <h2 class="privacy-heading">Your kindness. Your choice.</h2>
+                        <h2 class="privacy-heading">Your kindness. <em>Your choice.</em></h2>
                         <p class="privacy-lead">
                             Helping should feel safe and voluntary. You stay in control of your availability, your
                             responses, and the contact details you choose to share.
@@ -454,18 +448,32 @@
              SECTION D — A Clearer Path From Request to Connection
         ======================================================== -->
         <section class="safety-statement-section" id="safety">
-            <div class="container">
+            <div class="container safety-statement-container">
                 <div class="safety-statement-card">
                     <header class="statement-card-header">
-                        <h3 class="statement-card-heading">A clearer path from request to connection</h3>
-                        <p class="statement-card-lead">
-                            When someone needs blood, knowing what happens next matters. Vizag With You helps patients,
-                            caregivers, and willing donors connect and coordinate.
-                        </p>
+                        <div class="statement-header-left">
+                            <div class="statement-eyebrow">
+                                <span class="statement-eyebrow-line" aria-hidden="true"></span>
+                                <span>SAFETY AND CARE</span>
+                            </div>
+                            <h3 class="statement-card-heading">A clearer path from request to <em>connection.</em></h3>
+                        </div>
+
                     </header>
 
                     <div class="statement-pillars-grid">
                         <div class="statement-pillar-item">
+                            <svg class="pillar-watermark pillar-watermark-map" viewBox="0 0 120 100" fill="none"
+                                aria-hidden="true">
+                                <path d="M25 10L45 90M60 5L85 95M10 35L115 20M15 70L110 55" stroke="#3D5A4C"
+                                    stroke-opacity="0.1" stroke-width="1" />
+                                <path d="M38 66L58 46L76 62L96 36" stroke="#3D5A4C" stroke-opacity="0.45"
+                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                <circle cx="38" cy="66" r="4" fill="#3D5A4C" fill-opacity="0.6" />
+                                <circle cx="76" cy="62" r="3.5" fill="#3D5A4C" fill-opacity="0.45" />
+                                <circle cx="96" cy="36" r="3.5" fill="#3D5A4C" fill-opacity="0.35" />
+                            </svg>
+                            <span class="pillar-step-badge">01</span>
                             <div class="pillar-icon-box" aria-hidden="true">
                                 <i class="fa-solid fa-users-viewfinder"></i>
                             </div>
@@ -474,6 +482,14 @@
                         </div>
 
                         <div class="statement-pillar-item">
+                            <svg class="pillar-watermark pillar-watermark-check" viewBox="0 0 100 100" fill="none"
+                                aria-hidden="true">
+                                <circle cx="58" cy="42" r="32" stroke="#8C7B65" stroke-opacity="0.18"
+                                    stroke-width="7" />
+                                <path d="M44 42L54 52L73 32" stroke="#8C7B65" stroke-opacity="0.2" stroke-width="6.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            <span class="pillar-step-badge">02</span>
                             <div class="pillar-icon-box" aria-hidden="true">
                                 <i class="fa-solid fa-hand-holding-heart"></i>
                             </div>
@@ -483,6 +499,15 @@
                         </div>
 
                         <div class="statement-pillar-item">
+                            <svg class="pillar-watermark pillar-watermark-lock" viewBox="0 0 100 100" fill="none"
+                                aria-hidden="true">
+                                <path d="M36 40V30C36 20 44 12 54 12C64 12 72 20 72 30V40" stroke="#8C7B65"
+                                    stroke-opacity="0.18" stroke-width="8" stroke-linecap="round" />
+                                <rect x="28" y="40" width="52" height="42" rx="8" fill="#8C7B65" fill-opacity="0.14" />
+                                <circle cx="54" cy="58" r="5" fill="#FAF8F5" />
+                                <path d="M54 61V69" stroke="#FAF8F5" stroke-width="4" stroke-linecap="round" />
+                            </svg>
+                            <span class="pillar-step-badge">03</span>
                             <div class="pillar-icon-box" aria-hidden="true">
                                 <i class="fa-solid fa-shield-halved"></i>
                             </div>
@@ -491,6 +516,12 @@
                                 hospital or blood centre.</p>
                         </div>
                     </div>
+
+
+                    <ul class="safety-trust-checks" role="list">
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i> Screening decides eligibility</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i> Never pay to coordinate a donation</li>
+                    </ul>
                 </div>
             </div>
         </section>
@@ -500,75 +531,122 @@
         ======================================================== -->
         <section class="faq-section" id="faq">
             <div class="container faq-container">
-                <header class="faq-header">
-                    <span class="section-eyebrow">GOOD TO KNOW</span>
-                    <h2 class="faq-title">A few questions, answered.</h2>
-                </header>
-
-                <div class="faq-accordion-list" role="region" aria-label="Frequently Asked Questions">
-
-                    <div class="faq-accordion-item">
-                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1"
-                            id="faq-trigger-1">
-                            <span class="faq-question-text">Who can register as a donor?</span>
-                            <i class="fa-solid fa-chevron-down faq-chevron-icon" aria-hidden="true"></i>
-                        </button>
-                        <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-trigger-1" hidden>
-                            <p class="faq-answer-text">
-                                You can create a volunteer profile and provide your availability and donation history.
-                                Whether you can donate on a particular day is determined by the authorized blood centre
-                                after screening.
+                <div class="faq-layout-grid">
+                    <div class="faq-intro-col">
+                        <header class="faq-header">
+                            <span class="section-eyebrow">GOOD TO KNOW</span>
+                            <h2 class="faq-title">A few questions, <em>answered.</em></h2>
+                            <p class="faq-subtitle">
+                                Everything you need to know about volunteering, receiving alerts, and coordinating
+                                safely.
                             </p>
+                        </header>
+
+                        <div class="faq-help-card">
+                            <div class="faq-help-icon" aria-hidden="true">
+                                <i class="fa-regular fa-comment-dots"></i>
+                            </div>
+                            <div class="faq-help-body">
+                                <p class="faq-help-title">Have a concern or feedback?</p>
+                                <p class="faq-help-desc">Flag suspicious requests or reach our moderation team anytime.
+                                </p>
+                                <button type="button" class="faq-help-btn open-report-trigger">
+                                    <span>Report a concern</span>
+                                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                </button>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="faq-accordion-item">
-                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2"
-                            id="faq-trigger-2">
-                            <span class="faq-question-text">Who receives a blood request?</span>
-                            <i class="fa-solid fa-chevron-down faq-chevron-icon" aria-hidden="true"></i>
-                        </button>
-                        <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2" hidden>
-                            <p class="faq-answer-text">
-                                Requests are intended for opted-in volunteers whose location preferences, availability,
-                                and donation history fit the request. Outreach may expand if more responses are needed.
-                                A notification does not guarantee that a donor will be available.
-                            </p>
-                        </div>
-                    </div>
+                    <div class="faq-accordion-list" role="region" aria-label="Frequently Asked Questions">
 
-                    <div class="faq-accordion-item">
-                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3"
-                            id="faq-trigger-3">
-                            <span class="faq-question-text">How is a donation confirmed?</span>
-                            <i class="fa-solid fa-chevron-down faq-chevron-icon" aria-hidden="true"></i>
-                        </button>
-                        <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-trigger-3" hidden>
-                            <p class="faq-answer-text">
-                                A completion code or QR exchange can record confirmation between participants. It does
-                                not independently prove that a medical donation occurred. ‘Community-confirmed’ means
-                                participants confirmed the event; ‘Facility-verified’ should appear only when supported
-                                by an authorized blood-centre record.
-                            </p>
+                        <div class="faq-accordion-item faq-open">
+                            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1"
+                                id="faq-trigger-1">
+                                <span class="faq-q-wrap">
+                                    <span class="faq-num-badge">01</span>
+                                    <span class="faq-question-text">Who can register as a donor?</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down faq-chevron-icon" aria-hidden="true"></i>
+                            </button>
+                            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-trigger-1">
+                                <p class="faq-answer-text">
+                                    You can create a volunteer profile and provide your availability and donation
+                                    history.
+                                    Whether you can donate on a particular day is determined by the authorized blood
+                                    centre
+                                    after screening.
+                                </p>
+                            </div>
                         </div>
-                    </div>
 
-                    <div class="faq-accordion-item">
-                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4"
-                            id="faq-trigger-4">
-                            <span class="faq-question-text">When can I receive invitations again?</span>
-                            <i class="fa-solid fa-chevron-down faq-chevron-icon" aria-hidden="true"></i>
-                        </button>
-                        <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-trigger-4" hidden>
-                            <p class="faq-answer-text">
-                                Invitations pause during your recovery period. For whole-blood donation in India, the
-                                applicable interval is generally 90 days for males and 120 days for females. Other
-                                donation types and medical deferrals follow different rules. The blood centre makes the
-                                final eligibility decision.
-                            </p>
+                        <div class="faq-accordion-item">
+                            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2"
+                                id="faq-trigger-2">
+                                <span class="faq-q-wrap">
+                                    <span class="faq-num-badge">02</span>
+                                    <span class="faq-question-text">Who receives a blood request?</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down faq-chevron-icon" aria-hidden="true"></i>
+                            </button>
+                            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2"
+                                hidden>
+                                <p class="faq-answer-text">
+                                    Requests are intended for opted-in volunteers whose location preferences,
+                                    availability,
+                                    and donation history fit the request. Outreach may expand if more responses are
+                                    needed.
+                                    A notification does not guarantee that a donor will be available.
+                                </p>
+                            </div>
                         </div>
-                    </div>
 
+                        <div class="faq-accordion-item">
+                            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3"
+                                id="faq-trigger-3">
+                                <span class="faq-q-wrap">
+                                    <span class="faq-num-badge">03</span>
+                                    <span class="faq-question-text">How is a donation confirmed?</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down faq-chevron-icon" aria-hidden="true"></i>
+                            </button>
+                            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-trigger-3"
+                                hidden>
+                                <p class="faq-answer-text">
+                                    A completion code or QR exchange can record confirmation between participants. It
+                                    does
+                                    not independently prove that a medical donation occurred. ‘Community-confirmed’
+                                    means
+                                    participants confirmed the event; ‘Facility-verified’ should appear only when
+                                    supported
+                                    by an authorized blood-centre record.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="faq-accordion-item">
+                            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4"
+                                id="faq-trigger-4">
+                                <span class="faq-q-wrap">
+                                    <span class="faq-num-badge">04</span>
+                                    <span class="faq-question-text">When can I receive invitations again?</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down faq-chevron-icon" aria-hidden="true"></i>
+                            </button>
+                            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-trigger-4"
+                                hidden>
+                                <p class="faq-answer-text">
+                                    Invitations pause during your recovery period. For whole-blood donation in India,
+                                    the
+                                    applicable interval is generally 90 days for males and 120 days for females. Other
+                                    donation types and medical deferrals follow different rules. The blood centre makes
+                                    the
+                                    final eligibility decision.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
                 </div>
             </div>
         </section>
@@ -579,27 +657,106 @@
         <section class="final-cta-section">
             <div class="container final-cta-container">
                 <div class="final-cta-card">
-                    <h2 class="final-cta-heading">Be there when someone nearby needs help.</h2>
-                    <p class="final-cta-lead">Request support for a loved one, or join the volunteers willing to
-                        respond.</p>
+                    <!-- Decorative background layers matching reference -->
+                    <div class="final-cta-bg-dots" aria-hidden="true"></div>
+                    <div class="final-cta-bg-glow" aria-hidden="true"></div>
+                    <svg class="final-cta-decor-svg" viewBox="0 0 1120 290" preserveAspectRatio="xMidYMid slice"
+                        fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <defs>
+                            <radialGradient id="ctaOrbGlow" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#FFC2B2" stop-opacity="0.55" />
+                                <stop offset="55%" stop-color="#FF9A84" stop-opacity="0.2" />
+                                <stop offset="100%" stop-color="#FF9A84" stop-opacity="0" />
+                            </radialGradient>
+                            <linearGradient id="ctaArcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.04" />
+                                <stop offset="50%" stop-color="#FFE0D6" stop-opacity="0.34" />
+                                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03" />
+                            </linearGradient>
+                            <linearGradient id="ctaHeartGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+                                <stop offset="0%" stop-color="#FFEAE5" />
+                                <stop offset="55%" stop-color="#FF9F91" />
+                                <stop offset="100%" stop-color="#E65D4E" />
+                            </linearGradient>
+                            <filter id="ctaSoftGlow" x="-50%" y="-50%" width="200%" height="200%">
+                                <feGaussianBlur stdDeviation="5" result="blur" />
+                                <feMerge>
+                                    <feMergeNode in="blur" />
+                                    <feMergeNode in="SourceGraphic" />
+                                </feMerge>
+                            </filter>
+                        </defs>
+
+                        <!-- Large faint blood drop watermark on far right -->
+                        <path
+                            d="M1040 -26 C1040 -26 925 96 925 162 C925 220 976 262 1040 262 C1104 262 1155 220 1155 162 C1155 96 1040 -26 1040 -26 Z"
+                            fill="#FFFFFF" opacity="0.05" />
+
+                        <!-- Concentric sweeping arcs -->
+                        <circle cx="540" cy="115" r="210" stroke="url(#ctaArcGrad)" stroke-width="1.2" />
+                        <circle cx="515" cy="122" r="156" stroke="url(#ctaArcGrad)" stroke-width="1.1" />
+                        <path d="M545 295 C575 182 695 142 785 215 C845 262 925 235 995 175" stroke="url(#ctaArcGrad)"
+                            stroke-width="1.1" />
+
+                        <!-- Small glowing nodes along the arcs -->
+                        <circle cx="678" cy="66" r="3.6" fill="#FFE0D6" filter="url(#ctaSoftGlow)" opacity="0.9" />
+                        <circle cx="702" cy="152" r="4" fill="#FFE0D6" filter="url(#ctaSoftGlow)" opacity="0.92" />
+                        <circle cx="728" cy="212" r="4.5" fill="#FFE8E2" filter="url(#ctaSoftGlow)" opacity="0.95" />
+
+                        <!-- Upper glowing heart orb -->
+                        <circle cx="724" cy="82" r="46" fill="url(#ctaOrbGlow)" />
+                        <circle cx="724" cy="82" r="27" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF"
+                            stroke-opacity="0.38" stroke-width="1.1" />
+                        <path
+                            d="M724 94 C724 94 712 86.2 712 78.6 C712 74.8 715 71.8 718.7 71.8 C720.9 71.8 722.9 73 724 74.7 C725.1 73 727.1 71.8 729.3 71.8 C733 71.8 736 74.8 736 78.6 C736 86.2 724 94 724 94 Z"
+                            fill="url(#ctaHeartGrad)" filter="url(#ctaSoftGlow)" />
+
+                        <!-- Lower-left glowing blood drop orb -->
+                        <circle cx="608" cy="192" r="32" fill="url(#ctaOrbGlow)" />
+                        <circle cx="608" cy="192" r="18" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF"
+                            stroke-opacity="0.4" stroke-width="1.1" />
+                        <path
+                            d="M608 183 C608 183 602.2 190.2 602.2 193.8 C602.2 197 604.8 199.5 608 199.5 C611.2 199.5 613.8 197 613.8 193.8 C613.8 190.2 608 183 608 183 Z"
+                            fill="#FFF0EC" filter="url(#ctaSoftGlow)" />
+                    </svg>
+
+                    <div class="final-cta-content">
+                        <div class="final-cta-eyebrow">
+                            <span class="final-cta-eyebrow-line" aria-hidden="true"></span>
+                            <span>BE THERE</span>
+                        </div>
+                        <h2 class="final-cta-heading">Be there when someone nearby needs help.</h2>
+                        <p class="final-cta-lead">Request support for a loved one, or join the volunteers willing to
+                            respond.</p>
+                    </div>
+
                     <div class="final-cta-buttons">
-                        <a href="request.html" class="btn btn-cta-request">
-                            <i class="fa-solid fa-hand-holding-medical" aria-hidden="true"></i>
-                            <span>Request Blood</span>
+                        <a href="request.html" class="btn-cta-request">
+                            <svg class="cta-btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <path d="M12 2.5C12 2.5 9 6 9 8a3 3 0 0 0 6 0c0-2-3-5.5-3-5.5z" />
+                                <path d="M4 14h5l2 2h4a2 2 0 0 1 0 4H9l-5-2v-4z" />
+                            </svg>
+                            <span>Request blood</span>
+                            <svg class="final-cta-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="m12 5 7 7-7 7" />
+                            </svg>
                         </a>
-                        <a href="register.html" class="btn btn-secondary btn-cta-donor">
-                            <i class="fa-solid fa-heart" aria-hidden="true"></i>
-                            <span>Become a Donor</span>
+                        <a href="register.html" class="btn-cta-donor">
+                            <svg class="cta-btn-icon" width="17" height="17" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <path
+                                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                            </svg>
+                            <span>Become a donor</span>
                         </a>
                     </div>
                 </div>
-            </div>
-            <!-- Static stylized blood drop illustration at one edge -->
-            <div class="final-cta-decor-mascot" aria-hidden="true">
-                <svg viewBox="0 0 100 115" width="80" height="92" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M50 4 C50 4 12 56 12 76 C12 96 29 104 50 104 C71 104 88 96 88 76 C88 56 50 4 50 4 Z"
-                        fill="#FFFFFF" opacity="0.16" />
-                </svg>
             </div>
         </section>
 
@@ -707,7 +864,8 @@
 
             <!-- Required Footer Copy -->
             <p class="footer-disclaimer-note">
-                Vizag With You is a voluntary community initiative. We do not provide medical services, emergency triage,
+                Vizag With You is a voluntary community initiative. We do not provide medical services, emergency
+                triage,
                 or blood testing. Always contact authorized medical professionals and local emergency services in urgent
                 situations.
             </p>

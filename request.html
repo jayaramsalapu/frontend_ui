@@ -9,9 +9,10 @@
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&family=Plus+Jakarta+Sans:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&family=Plus+Jakarta+Sans:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="request-lifeline.css?v=2">
 </head>
 
 <body data-page="request" class="request-page">
@@ -30,15 +31,17 @@
         </a>
     </div>
 
-    <!-- PAGE HERO -->
-    <div class="page-hero request-hero">
-        <div class="eyebrow">— DIRECT COMMUNITY AID</div>
-        <h1>Request blood, <span class="serif">simply.</span></h1>
-        <p>Share your emergency requirement step by step to connect directly with nearby verified volunteer donors.</p>
-    </div>
+    <div class="request-page-shell">
+        <!-- PAGE HERO (Aligned above both cards) -->
+        <div class="page-hero request-hero">
+            <div class="eyebrow">— DIRECT COMMUNITY AID</div>
+            <h1>Request blood, <span class="serif">simply.</span></h1>
+        </div>
 
-    <!-- CENTERED HORIZONTAL STEPPED WIZARD (NO RIGHT SIDEBAR) -->
-    <main class="request-wizard-container">
+        <div class="request-split-layout">
+            <div class="request-left-col">
+                <!-- STEPPED WIZARD -->
+                <main class="request-wizard-container">
 
         <div class="request-card">
 
@@ -337,23 +340,126 @@
 
                 <!-- STEP NAVIGATION ACTIONS ROW -->
                 <div class="request-actions-row" id="reqActionsRow">
-                    <button type="button" class="btn-back" id="reqBackBtn" style="display: none;">
-                        <i class="fa-solid fa-arrow-left"></i>
-                        <span>Back</span>
-                    </button>
-                    <button type="button" class="btn-next" id="reqNextBtn">
-                        <span>Continue ↗</span>
-                    </button>
+                    <div class="req-privacy-pill">
+                        <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                        <span>Your request is verified &amp; private until shared with matching donors</span>
+                    </div>
+                    <div class="req-actions-btns">
+                        <button type="button" class="btn-back" id="reqBackBtn" style="display: none;">
+                            <i class="fa-solid fa-arrow-left"></i>
+                            <span>Back</span>
+                        </button>
+                        <button type="button" class="btn-next" id="reqNextBtn">
+                            <span>Continue <i class="fa-solid fa-arrow-right"></i></span>
+                        </button>
+                    </div>
                 </div>
 
             </form>
 
-            <!-- FOOTER SAFETY DISCLAIMER -->
-            
-
         </div>
 
     </main>
+        </div>
+
+        <!-- RIGHT COLUMN: LIVE ANIMATED COMMUNITY LIFELINE PANEL -->
+        <aside class="request-lifeline-panel" id="requestLifelinePanel" aria-label="Live request progress animation">
+            <div class="lifeline-header">
+                <div class="lifeline-eyebrow">— COMMUNITY LIFELINE · REACH</div>
+                <h2 class="lifeline-title">Connecting you to nearby donors.</h2>
+                <p class="lifeline-sub">Completing your request alerts verified volunteers in your area.</p>
+            </div>
+
+            <div class="lifeline-status-wrap">
+                <div class="lifeline-status-pill" id="lifelineStatusPill">
+                    <span class="lifeline-status-icon" aria-hidden="true">
+                        <i class="fa-solid fa-heart"></i>
+                    </span>
+                    <span class="lifeline-status-text" id="lifelineStatusMsg">Filling details unlocks matching donors nearby</span>
+                </div>
+            </div>
+
+            <div class="lifeline-canvas">
+                <svg class="lifeline-svg" viewBox="0 0 460 278" preserveAspectRatio="none" aria-hidden="true">
+                    <!-- Background dashed paths -->
+                    <path class="lifeline-path-bg" d="M 105 58 C 165 58, 185 142, 230 144" />
+                    <path class="lifeline-path-bg" d="M 355 76 C 300 76, 278 136, 230 144" />
+                    <path class="lifeline-path-bg" d="M 355 224 C 300 224, 276 156, 230 144" />
+
+                    <!-- Animated solid paths drawn as each step completes -->
+                    <path class="lifeline-path-fill" id="lifelinePath1" d="M 105 58 C 165 58, 185 142, 230 144" />
+                    <path class="lifeline-path-fill" id="lifelinePath2" d="M 355 76 C 300 76, 278 136, 230 144" />
+                    <path class="lifeline-path-fill" id="lifelinePath3" d="M 355 224 C 300 224, 276 156, 230 144" />
+                </svg>
+
+                <!-- Center Pulsing Heart & Radar Rings -->
+                <div class="lifeline-heart-core" aria-hidden="true">
+                    <div class="lifeline-ring lifeline-ring-1"></div>
+                    <div class="lifeline-ring lifeline-ring-2"></div>
+                    <div class="lifeline-ring lifeline-ring-3"></div>
+                    <div class="lifeline-heart-orb" id="lifelineHeartOrb">
+                        <svg width="26" height="24" viewBox="0 0 26 24" fill="none">
+                            <path d="M13 22.2C13 22.2 2 14.8 2 7.5C2 4.1 4.7 1.5 8 1.5C10 1.5 11.8 2.5 13 4.1C14.2 2.5 16 1.5 18 1.5C21.3 1.5 24 4.1 24 7.5C24 14.8 13 22.2 13 22.2Z" fill="#FFFFFF" fill-opacity="0.22" />
+                            <path class="ecg-line" d="M3.5 11.5H8.5L10.5 7.5L13 15L15.5 9.5L17.2 11.5H22.5" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Ambient Network Labels -->
+                <div class="lifeline-ambient lifeline-ambient-1" aria-hidden="true">
+                    <span class="ambient-dot"></span>
+                    <span>24 Verified donors in area</span>
+                </div>
+                <div class="lifeline-ambient lifeline-ambient-2" aria-hidden="true">
+                    <span class="ambient-dot"></span>
+                    <span>Hospital dispatch network</span>
+                </div>
+                <div class="lifeline-ambient lifeline-ambient-3" aria-hidden="true">
+                    <span class="ambient-dot"></span>
+                    <span>Emergency response chain</span>
+                </div>
+
+                <!-- Step 1 Node -->
+                <div class="lifeline-node lifeline-node-1 is-active" id="lifelineNode1">
+                    <div class="lifeline-node-icon" aria-hidden="true">
+                        <i class="fa-regular fa-user"></i>
+                    </div>
+                    <div class="lifeline-node-text">
+                        <span class="lifeline-node-title">Your Contact</span>
+                        <span class="lifeline-node-sub" id="node1Sub">Waiting for details</span>
+                    </div>
+                </div>
+
+                <!-- Step 2 Node -->
+                <div class="lifeline-node lifeline-node-2" id="lifelineNode2">
+                    <div class="lifeline-node-icon" aria-hidden="true">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+                    <div class="lifeline-node-text">
+                        <span class="lifeline-node-title">Step 2: Patient &amp; Need</span>
+                        <span class="lifeline-node-sub" id="node2Sub">Blood group &amp; units</span>
+                    </div>
+                </div>
+
+                <!-- Step 3 Node -->
+                <div class="lifeline-node lifeline-node-3" id="lifelineNode3">
+                    <div class="lifeline-node-icon" aria-hidden="true">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <div class="lifeline-node-text">
+                        <span class="lifeline-node-title">Step 3: Hospital Location</span>
+                        <span class="lifeline-node-sub" id="node3Sub">Hospital &amp; city</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lifeline-footer-meter">
+                <div class="lifeline-big-percent" id="lifelineBigPercent">0%</div>
+                <div class="lifeline-steps-sub" id="lifelineStepsSub">READY TO BROADCAST · 0 OF 3 STEPS</div>
+            </div>
+        </aside>
+        </div>
+    </div>
 
     <!-- INTERACTIVE STEP WIZARD LOGIC -->
     <script>
@@ -390,6 +496,146 @@
             }
 
             let currentStep = 0;
+            let lastCompletedMask = 0;
+
+            const lifelineNode1 = document.getElementById("lifelineNode1");
+            const lifelineNode2 = document.getElementById("lifelineNode2");
+            const lifelineNode3 = document.getElementById("lifelineNode3");
+            const lifelinePath1 = document.getElementById("lifelinePath1");
+            const lifelinePath2 = document.getElementById("lifelinePath2");
+            const lifelinePath3 = document.getElementById("lifelinePath3");
+            const lifelineHeartOrb = document.getElementById("lifelineHeartOrb");
+            const lifelineStatusMsg = document.getElementById("lifelineStatusMsg");
+            const lifelineBigPercent = document.getElementById("lifelineBigPercent");
+            const lifelineStepsSub = document.getElementById("lifelineStepsSub");
+            const node1Sub = document.getElementById("node1Sub");
+            const node2Sub = document.getElementById("node2Sub");
+            const node3Sub = document.getElementById("node3Sub");
+
+            const triggerHeartPulse = () => {
+                if (!lifelineHeartOrb) return;
+                lifelineHeartOrb.classList.remove("is-beating");
+                void lifelineHeartOrb.offsetWidth;
+                lifelineHeartOrb.classList.add("is-beating");
+            };
+
+            const syncLifelineAnimation = () => {
+                const nameVal = (reqName?.value || "").trim();
+                const emailVal = (reqEmail?.value || "").trim();
+                const phoneDigits = (reqPhone?.value || "").replace(/[^0-9]/g, "");
+
+                const bgChecked = document.querySelector('input[name="blood_group"]:checked');
+                const bgVal = bgChecked ? bgChecked.value : "";
+                const unitsNum = parseInt(reqUnits?.value, 10);
+                const dateVal = reqDate?.value || "";
+
+                const hospVal = (reqHospital?.value || "").trim();
+                const addrVal = (reqAddress?.value || "").trim();
+                const cityVal = (reqCity?.value || "").trim();
+
+                // Individual field completion (9 required fields)
+                const checks = [
+                    nameVal.length >= 2,
+                    emailVal.includes("@") && emailVal.includes("."),
+                    phoneDigits.length >= 10,
+                    Boolean(bgVal),
+                    !isNaN(unitsNum) && unitsNum >= 1 && unitsNum <= 10,
+                    Boolean(dateVal),
+                    hospVal.length >= 3,
+                    addrVal.length >= 3,
+                    cityVal.length >= 2
+                ];
+
+                const filledCount = checks.filter(Boolean).length;
+                const livePercent = currentStep === 3 ? 100 : Math.round((filledCount / checks.length) * 100);
+
+                // Step-level completion
+                const step1Done = checks[0] && checks[1] && checks[2];
+                const step2Done = checks[3] && checks[4] && checks[5];
+                const step3Done = checks[6] && checks[7] && checks[8];
+                const stepsDoneCount = (step1Done ? 1 : 0) + (step2Done ? 1 : 0) + (step3Done ? 1 : 0);
+
+                // Update horizontal wizard progress bar & big lifeline percentage
+                if (reqPercent) reqPercent.textContent = `${livePercent}%`;
+                if (reqProgressFill) reqProgressFill.style.width = `${livePercent}%`;
+                if (lifelineBigPercent) {
+                    lifelineBigPercent.textContent = `${livePercent}%`;
+                    lifelineBigPercent.classList.toggle("is-100", livePercent === 100);
+                }
+                if (lifelineStepsSub) {
+                    lifelineStepsSub.textContent = currentStep === 3
+                        ? "BROADCAST SENT · 3 OF 3 STEPS"
+                        : `READY TO BROADCAST · ${stepsDoneCount} OF 3 STEPS`;
+                }
+
+                // Update Step 1 Node & Path
+                if (lifelineNode1) {
+                    lifelineNode1.classList.toggle("is-complete", step1Done);
+                    lifelineNode1.classList.toggle("is-active", !step1Done && (currentStep === 0 || nameVal.length > 0));
+                }
+                if (lifelinePath1) lifelinePath1.classList.toggle("is-drawn", step1Done || nameVal.length >= 2);
+                if (node1Sub) {
+                    node1Sub.textContent = step1Done
+                        ? `Ready · ${nameVal.split(" ")[0]}`
+                        : (nameVal.length > 0 ? `${nameVal.split(" ")[0]} · filling contact` : "Waiting for details");
+                }
+
+                // Update Step 2 Node & Path
+                if (lifelineNode2) {
+                    lifelineNode2.classList.toggle("is-complete", step2Done);
+                    lifelineNode2.classList.toggle("is-active", !step2Done && (currentStep === 1 || Boolean(bgVal)));
+                }
+                if (lifelinePath2) lifelinePath2.classList.toggle("is-drawn", step2Done || Boolean(bgVal));
+                if (node2Sub) {
+                    if (bgVal && !isNaN(unitsNum) && unitsNum >= 1) {
+                        node2Sub.textContent = `${bgVal} · ${unitsNum} Unit${unitsNum > 1 ? "s" : ""}`;
+                    } else if (bgVal) {
+                        node2Sub.textContent = `${bgVal} selected`;
+                    } else {
+                        node2Sub.textContent = "Blood group & units";
+                    }
+                }
+
+                // Update Step 3 Node & Path
+                if (lifelineNode3) {
+                    lifelineNode3.classList.toggle("is-complete", step3Done);
+                    lifelineNode3.classList.toggle("is-active", !step3Done && (currentStep === 2 || hospVal.length > 0));
+                }
+                if (lifelinePath3) lifelinePath3.classList.toggle("is-drawn", step3Done || hospVal.length >= 3);
+                if (node3Sub) {
+                    if (hospVal && cityVal) {
+                        node3Sub.textContent = `${hospVal}, ${cityVal}`;
+                    } else if (hospVal) {
+                        node3Sub.textContent = hospVal;
+                    } else {
+                        node3Sub.textContent = "Hospital & city";
+                    }
+                }
+
+                // Dynamic floating status message
+                if (lifelineStatusMsg) {
+                    if (currentStep === 3) {
+                        lifelineStatusMsg.textContent = `Broadcast sent to ${bgVal || "matching"} donors nearby!`;
+                    } else if (step3Done && step2Done && step1Done) {
+                        lifelineStatusMsg.textContent = `All set! Ready to alert ${bgVal} donors near ${cityVal}`;
+                    } else if (bgVal) {
+                        lifelineStatusMsg.textContent = `Matching ${bgVal} volunteer donors in your area`;
+                    } else if (step1Done) {
+                        lifelineStatusMsg.textContent = `Contact ready · Select blood group next`;
+                    } else if (nameVal.length >= 2) {
+                        lifelineStatusMsg.textContent = `Hi ${nameVal.split(" ")[0]}, complete your contact details`;
+                    } else {
+                        lifelineStatusMsg.textContent = "Filling details unlocks matching donors nearby";
+                    }
+                }
+
+                // Pulse the heart orb whenever a new step completes
+                const newMask = (step1Done ? 1 : 0) | (step2Done ? 2 : 0) | (step3Done ? 4 : 0);
+                if (newMask > lastCompletedMask) {
+                    triggerHeartPulse();
+                }
+                lastCompletedMask = newMask;
+            };
 
             const stepInfo = [
                 { title: "Step 1 of 3 · Your Contact", percent: "0%", btn: 'Continue <i class="fa-solid fa-arrow-right"></i>' },
@@ -429,8 +675,6 @@
                 if (currentStep < 3) {
                     const info = stepInfo[currentStep];
                     if (reqStepText) reqStepText.textContent = info.title;
-                    if (reqPercent) reqPercent.textContent = info.percent;
-                    if (reqProgressFill) reqProgressFill.style.width = info.percent;
                     if (reqNextBtn) {
                         reqNextBtn.innerHTML = `<span>${info.btn}</span>`;
                         reqNextBtn.disabled = false;
@@ -449,7 +693,19 @@
                     if (reqActionsRow) reqActionsRow.style.display = "none";
                     if (reqDisclaimer) reqDisclaimer.style.display = "none";
                 }
+                syncLifelineAnimation();
             };
+
+            // Live listener on all form inputs so the lifeline animates as the user fills each box
+            const bloodRequestForm = document.getElementById("bloodRequestForm");
+            if (bloodRequestForm) {
+                bloodRequestForm.addEventListener("input", syncLifelineAnimation);
+                bloodRequestForm.addEventListener("change", () => {
+                    syncLifelineAnimation();
+                    triggerHeartPulse();
+                });
+            }
+            syncLifelineAnimation();
 
             // Review edit buttons to navigate directly back to any step
             document.querySelectorAll(".btn-review-edit").forEach(btn => {

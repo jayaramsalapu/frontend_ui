@@ -1,0 +1,522 @@
+/* ==========================================================================
+   REQUEST BLOOD — SPLIT LAYOUT & LIVE COMMUNITY LIFELINE ANIMATION
+   ========================================================================== */
+
+.request-page {
+    background: #FAF8F5;
+    min-height: 100vh;
+}
+
+.request-page-shell {
+    max-width: 1180px;
+    margin: 8px auto 64px;
+    padding: 0 24px;
+}
+
+.request-page-shell .request-hero {
+    text-align: left;
+    padding: 10px 0 18px;
+    max-width: none;
+    margin: 0;
+}
+
+.request-page-shell .request-hero .eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    color: #B34334;
+    margin-bottom: 6px;
+}
+
+.request-page-shell .request-hero h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: #212824;
+    margin: 0;
+}
+
+.request-page-shell .request-hero h1 .serif {
+    font-style: italic;
+    color: #B34334;
+    font-weight: 600;
+}
+
+.request-split-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.98fr);
+    gap: clamp(24px, 3.5vw, 40px);
+    align-items: start;
+}
+
+.request-left-col .request-wizard-container {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+.request-left-col .request-card {
+    border-radius: 22px;
+    padding: 28px 30px 26px;
+    box-shadow: 0 16px 40px -18px rgba(41, 34, 24, 0.12);
+    border: 1px solid rgba(41, 54, 49, 0.08);
+}
+
+.request-actions-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: nowrap;
+    margin-top: 22px;
+}
+
+.req-privacy-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #F7F4EE;
+    border: 1px solid rgba(41, 54, 49, 0.08);
+    border-radius: 999px;
+    padding: 7px 12px;
+    font-size: 11px;
+    color: #55645C;
+    line-height: 1.3;
+}
+
+.req-privacy-pill i {
+    font-size: 11px;
+    color: #7A8880;
+}
+
+.req-actions-btns {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+}
+
+/* ==========================================================================
+   RIGHT COLUMN — LIVE COMMUNITY LIFELINE PANEL
+   ========================================================================== */
+.request-lifeline-panel {
+    position: sticky;
+    top: 24px;
+    background: linear-gradient(145deg, #FBF0EC 0%, #F7EFEA 52%, #EFF3EE 100%);
+    border: 1px solid rgba(179, 67, 52, 0.11);
+    border-radius: 22px;
+    padding: 28px 26px 24px;
+    box-shadow: 0 20px 48px -20px rgba(72, 32, 24, 0.14);
+    overflow: hidden;
+}
+
+.lifeline-header {
+    position: relative;
+    z-index: 2;
+}
+
+.lifeline-eyebrow {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #B34334;
+    margin-bottom: 6px;
+}
+
+.lifeline-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #212824;
+    margin: 0 0 6px;
+}
+
+.lifeline-sub {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #5A655F;
+    margin: 0;
+}
+
+.lifeline-status-wrap {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 16px;
+    position: relative;
+    z-index: 3;
+}
+
+.lifeline-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid rgba(179, 67, 52, 0.12);
+    border-radius: 14px;
+    padding: 9px 14px;
+    max-width: 270px;
+    box-shadow: 0 10px 24px -10px rgba(41, 34, 24, 0.14);
+    transition: transform 220ms ease, border-color 220ms ease;
+}
+
+.lifeline-status-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #FCEEEB;
+    color: #C84B31;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.lifeline-status-text {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: #26302B;
+}
+
+/* Central Animated Network Canvas */
+.lifeline-canvas {
+    position: relative;
+    height: 278px;
+    margin: 10px 0 8px;
+}
+
+.lifeline-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.lifeline-path-bg {
+    fill: none;
+    stroke: rgba(179, 67, 52, 0.24);
+    stroke-width: 1.6;
+    stroke-dasharray: 4 4;
+}
+
+.lifeline-path-fill {
+    fill: none;
+    stroke: #C84B31;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-dasharray: 220;
+    stroke-dashoffset: 220;
+    transition: stroke-dashoffset 550ms cubic-bezier(0.22, 1, 0.36, 1), opacity 300ms ease;
+    opacity: 0;
+}
+
+.lifeline-path-fill.is-drawn {
+    stroke-dashoffset: 0;
+    opacity: 1;
+}
+
+/* Concentric Radar Rings & Center Heart */
+.lifeline-heart-core {
+    position: absolute;
+    left: 50%;
+    top: 52%;
+    transform: translate(-50%, -50%);
+    width: 170px;
+    height: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.lifeline-ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(200, 75, 49, 0.16);
+    animation: lifelinePulseRing 3.6s ease-out infinite;
+}
+
+.lifeline-ring-1 {
+    width: 82px;
+    height: 82px;
+    background: radial-gradient(circle, rgba(200, 75, 49, 0.14) 0%, rgba(200, 75, 49, 0) 70%);
+}
+
+.lifeline-ring-2 {
+    width: 126px;
+    height: 126px;
+    animation-delay: 0.7s;
+}
+
+.lifeline-ring-3 {
+    width: 170px;
+    height: 170px;
+    border-color: rgba(200, 75, 49, 0.1);
+    animation-delay: 1.4s;
+}
+
+@keyframes lifelinePulseRing {
+    0% {
+        transform: scale(0.95);
+        opacity: 0.85;
+    }
+    50% {
+        transform: scale(1.03);
+        opacity: 0.45;
+    }
+    100% {
+        transform: scale(0.95);
+        opacity: 0.85;
+    }
+}
+
+.lifeline-heart-orb {
+    position: relative;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #F07B63 0%, #C84B31 70%, #9E331E 100%);
+    box-shadow: 0 10px 26px rgba(200, 75, 49, 0.4), 0 0 0 6px rgba(200, 75, 49, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 280ms ease;
+}
+
+.lifeline-heart-orb.is-beating {
+    animation: heartBeatPop 650ms ease;
+}
+
+@keyframes heartBeatPop {
+    0% { transform: scale(1); }
+    35% { transform: scale(1.16); box-shadow: 0 14px 32px rgba(200, 75, 49, 0.52), 0 0 0 10px rgba(200, 75, 49, 0.18); }
+    100% { transform: scale(1); }
+}
+
+.ecg-line {
+    stroke-dasharray: 48;
+    stroke-dashoffset: 48;
+    animation: ecgDraw 2.2s ease-in-out infinite;
+}
+
+@keyframes ecgDraw {
+    0% { stroke-dashoffset: 48; opacity: 0.5; }
+    45% { stroke-dashoffset: 0; opacity: 1; }
+    100% { stroke-dashoffset: -48; opacity: 0.5; }
+}
+
+/* 3 Step Node Cards */
+.lifeline-node {
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.86);
+    border: 1px solid rgba(41, 54, 49, 0.1);
+    border-radius: 13px;
+    padding: 8px 12px;
+    min-width: 158px;
+    max-width: 220px;
+    box-shadow: 0 8px 20px -10px rgba(41, 34, 24, 0.14);
+    backdrop-filter: blur(6px);
+    transition: transform 240ms ease, border-color 240ms ease, background-color 240ms ease, box-shadow 240ms ease;
+}
+
+.lifeline-node-1 {
+    top: 22px;
+    left: 6px;
+}
+
+.lifeline-node-2 {
+    top: 44px;
+    right: 6px;
+}
+
+.lifeline-node-3 {
+    bottom: 24px;
+    right: 6px;
+}
+
+.lifeline-node-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #F4EFE9;
+    color: #6B756F;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+    transition: background-color 240ms ease, color 240ms ease, transform 240ms ease;
+}
+
+.lifeline-node-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.lifeline-node-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #212824;
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.lifeline-node-sub {
+    font-size: 10.5px;
+    color: #69746E;
+    line-height: 1.3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Active & Complete States for Nodes */
+.lifeline-node.is-active {
+    background: #FFFFFF;
+    border-color: rgba(200, 75, 49, 0.38);
+    box-shadow: 0 12px 26px -10px rgba(200, 75, 49, 0.22);
+    transform: translateY(-2px);
+}
+
+.lifeline-node.is-active .lifeline-node-icon {
+    background: #FCEEEB;
+    color: #C84B31;
+}
+
+.lifeline-node.is-complete {
+    background: #FFFFFF;
+    border-color: rgba(200, 75, 49, 0.45);
+    box-shadow: 0 12px 26px -10px rgba(200, 75, 49, 0.25);
+}
+
+.lifeline-node.is-complete .lifeline-node-icon {
+    background: #C84B31;
+    color: #FFFFFF;
+    transform: scale(1.06);
+}
+
+.lifeline-node.is-complete .lifeline-node-sub {
+    color: #B34334;
+    font-weight: 600;
+}
+
+/* Ambient Micro Labels */
+.lifeline-ambient {
+    position: absolute;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10.5px;
+    color: #66716B;
+    pointer-events: none;
+}
+
+.ambient-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: rgba(200, 75, 49, 0.5);
+    box-shadow: 0 0 0 3px rgba(200, 75, 49, 0.14);
+}
+
+.lifeline-ambient-1 {
+    top: 132px;
+    left: 10px;
+}
+
+.lifeline-ambient-2 {
+    top: 142px;
+    right: 12px;
+}
+
+.lifeline-ambient-3 {
+    bottom: 42px;
+    left: 24px;
+}
+
+/* Bottom Live Percentage Readout */
+.lifeline-footer-meter {
+    text-align: center;
+    margin-top: 4px;
+    position: relative;
+    z-index: 2;
+}
+
+.lifeline-big-percent {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #212824;
+    letter-spacing: -0.02em;
+    transition: transform 200ms ease, color 200ms ease;
+}
+
+.lifeline-big-percent.is-100 {
+    color: #2E6F4E;
+}
+
+.lifeline-steps-sub {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #69746E;
+    margin-top: 4px;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 980px) {
+    .request-split-layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .request-lifeline-panel {
+        position: static;
+    }
+}
+
+@media (max-width: 560px) {
+    .request-page-shell {
+        padding: 0 14px;
+    }
+
+    .request-actions-row {
+        flex-wrap: wrap;
+    }
+
+    .request-left-col .request-card {
+        padding: 22px 16px 20px;
+    }
+
+    .lifeline-canvas {
+        height: 250px;
+    }
+
+    .lifeline-node {
+        min-width: 136px;
+        max-width: 158px;
+        padding: 7px 9px;
+    }
+
+    .lifeline-ambient {
+        display: none;
+    }
+}
