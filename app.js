@@ -248,6 +248,102 @@ document.addEventListener("DOMContentLoaded", () => {
   updateScrollState();
 
   /* ========================================
+     1.8 NAVBAR SLIDING PILL & SCROLLSPY
+  ======================================== */
+  const desktopNav = document.querySelector(".site-header .nav-links");
+  const pillIndicator = desktopNav ? desktopNav.querySelector(".nav-pill-indicator") : null;
+
+  if (desktopNav && pillIndicator) {
+    desktopNav.classList.add("has-pill-indicator");
+    const navAnchors = Array.from(desktopNav.querySelectorAll(":scope > a"));
+    let isHoveringNav = false;
+
+    const getActiveAnchor = () => navAnchors.find(a => a.classList.contains("active")) || null;
+
+    const movePillTo = (targetLink) => {
+      if (!targetLink || window.innerWidth <= 960) {
+        pillIndicator.style.opacity = "0";
+        return;
+      }
+      pillIndicator.style.width = `${targetLink.offsetWidth}px`;
+      pillIndicator.style.transform = `translateX(${targetLink.offsetLeft}px)`;
+      pillIndicator.style.opacity = "1";
+    };
+
+    navAnchors.forEach(link => {
+      link.addEventListener("mouseenter", () => {
+        isHoveringNav = true;
+        movePillTo(link);
+      });
+      link.addEventListener("focus", () => {
+        movePillTo(link);
+      });
+    });
+
+    desktopNav.addEventListener("mouseleave", () => {
+      isHoveringNav = false;
+      movePillTo(getActiveAnchor());
+    });
+
+    desktopNav.addEventListener("focusout", (e) => {
+      if (!desktopNav.contains(e.relatedTarget) && !isHoveringNav) {
+        movePillTo(getActiveAnchor());
+      }
+    });
+
+    window.addEventListener("resize", () => {
+      if (!isHoveringNav) {
+        movePillTo(getActiveAnchor());
+      }
+    }, { passive: true });
+
+    // ScrollSpy for section links (#how-it-works, #safety, #faq, #about)
+    const sectionPairs = navAnchors
+      .map(a => {
+        const href = a.getAttribute("href");
+        if (!href || !href.startsWith("#")) return null;
+        const sec = document.querySelector(href);
+        return sec ? { link: a, section: sec } : null;
+      })
+      .filter(Boolean);
+
+    if (sectionPairs.length && "IntersectionObserver" in window) {
+      const setActiveAnchor = (activeLink) => {
+        navAnchors.forEach(a => a.classList.toggle("active", a === activeLink));
+        if (!isHoveringNav) {
+          movePillTo(activeLink);
+        }
+      };
+
+      const spyObserver = new IntersectionObserver((entries) => {
+        if ((window.pageYOffset || document.documentElement.scrollTop) < 160) {
+          setActiveAnchor(null);
+          return;
+        }
+        const visible = entries
+          .filter(entry => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+        if (visible) {
+          const match = sectionPairs.find(p => p.section === visible.target);
+          if (match) setActiveAnchor(match.link);
+        }
+      }, {
+        rootMargin: "-30% 0px -55% 0px",
+        threshold: [0.05, 0.25, 0.5]
+      });
+
+      sectionPairs.forEach(p => spyObserver.observe(p.section));
+
+      window.addEventListener("scroll", () => {
+        if ((window.pageYOffset || document.documentElement.scrollTop) < 160) {
+          if (getActiveAnchor()) setActiveAnchor(null);
+        }
+      }, { passive: true });
+    }
+  }
+
+  /* ========================================
      SUBTLE 2-3° CARD TILT (FINE POINTER ONLY)
   ======================================== */
   const hasFinePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;

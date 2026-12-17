@@ -3,7 +3,11 @@
    ========================================================================== */
 
 .request-page {
-    background: #FAF8F5;
+    background:
+        radial-gradient(ellipse 80% 70% at 14% 18%, rgba(255, 255, 255, 0.92) 0%, transparent 62%),
+        radial-gradient(ellipse 65% 60% at 88% 84%, rgba(209, 233, 246, 0.72) 0%, transparent 65%),
+        linear-gradient(135deg, #F6FAFD 0%, #EBF4FA 48%, #E2EFF7 100%);
+    background-attachment: fixed;
     min-height: 100vh;
 }
 
@@ -29,7 +33,7 @@
 }
 
 .request-page-shell .request-hero h1 {
-    font-family: 'Fraunces', Georgia, serif;
+    font-family: var(--font-heading), 'Plus Jakarta Sans', sans-serif;
     font-size: clamp(28px, 3vw, 38px);
     font-weight: 700;
     line-height: 1.15;
@@ -39,9 +43,9 @@
 }
 
 .request-page-shell .request-hero h1 .serif {
-    font-style: italic;
-    color: #B34334;
-    font-weight: 600;
+    font-style: normal;
+    color: var(--accent);
+    font-weight: 800;
 }
 
 .request-split-layout {
@@ -58,10 +62,12 @@
 }
 
 .request-left-col .request-card {
-    border-radius: 22px;
+    border-radius: 24px;
     padding: 28px 30px 26px;
-    box-shadow: 0 16px 40px -18px rgba(41, 34, 24, 0.12);
-    border: 1px solid rgba(41, 54, 49, 0.08);
+    box-shadow:
+        0 18px 44px rgba(24, 54, 78, 0.08),
+        0 2px 6px rgba(24, 54, 78, 0.03);
+    border: 1px solid rgba(198, 221, 236, 0.85);
 }
 
 .request-actions-row {
@@ -77,8 +83,8 @@
     display: inline-flex;
     align-items: center;
     gap: 7px;
-    background: #F7F4EE;
-    border: 1px solid rgba(41, 54, 49, 0.08);
+    background: #F3F8FC;
+    border: 1px solid rgba(198, 221, 236, 0.8);
     border-radius: 999px;
     padding: 7px 12px;
     font-size: 11px;
